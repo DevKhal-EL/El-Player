@@ -1,6 +1,6 @@
 # El-Player — player de músicas locais
 
-[IMAGE](./assets/image.png)
+![image.png](./assets/image.png)
 
 Projeto acadêmico do no curso Técnico em Desenvolvimento de Sistemas, com o objetivo de praticar conceitos de componentização, design e uso de frameworks de front-end. O projeto é um Aplicativo Android de reprodução de músicas importadas pelo seletor nativo do aparelho. Foi criado com React Native, Expo e JavaScript e usa apenas recursos compatíveis com Expo Go.
 
